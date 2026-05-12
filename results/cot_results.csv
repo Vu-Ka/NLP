@@ -1,0 +1,56 @@
+﻿id,dataset,type,question,ground_truth,prediction,raw_response,latency_seconds,method
+viquad_validation_0012-0028-0006,UIT-ViQuAD2.0,reading_qa,Vì sao chính quyền Anh không muốn ông chết trong tù?,có thể làm lòng căm phẫn của công chúng vượt khỏi tầm kiểm soát,"Chính quyền Anh không muốn Gandhi chết trong tù vì cái chết của ông sẽ trở thành một sự kiện chấn động, có thể làm lòng căm phẫn của công chúng Ấn Độ vượt khỏi tầm kiểm soát, dẫn đến các phong trào nổi dậy và bạo loạn quy mô lớn mà Anh không thể đối phó.","Reasoning:
+
+**Bước 1:** Từ context, ta biết Gandhi là lãnh đạo tinh thần tối cao của phong trào đấu tranh giành độc lập cho Ấn Độ, có sức ảnh hưởng sâu rộng đối với hàng triệu người dân Ấn Độ.
+
+**Bước 2:** Gandhi bị bắt giam và giam tại điện Aga Khan ở Pune. Trong thời gian bị giam, ông phải chịu đựng những nỗi đau lớn nhất trong đời: vợ ông — Kasturbai — qua đời, và người thư ký thân tín Mahadev Desai (người ông xem như con trai) cũng qua đời vì nhồi máu cơ tim.
+
+**Bước 3:** Sức khỏe Gandhi sa sút nghiêm trọng, cần được phẫu thuật. Điều này khiến nguy cơ ông tử vong trong tù trở nên rất cao.
+
+**Bước 4:** Context nêu rõ: *""Chính quyền Anh không muốn ông chết trong tù vì đây là một sự kiện có thể làm lòng căm phẫn của công chúng vượt khỏi tầm kiểm soát.""* Điều này có nghĩa là cái chết của Gandhi trong tù sẽ được coi là hành vi sát hại từ phía Anh, và sẽ kích động lòng phẫn nộ của toàn dân Ấn Độ, có thể dẫn đến các cuộc biểu tình, bạo loạn, nổi dậy quy mô lớn mà chính quyền Anh không thể kiểm soát được.
+
+**Bước 5:** Chính vì lo ngại về hậu quả chính trị và xã hội nghiêm trọng này, chính quyền Anh đã quyết định thả Gandhi trước khi chiến tranh chấm dứt, nhằm tránh việc ông chết trong tù gây ra một cuộc khủng hoảng không thể kiểm soát.
+
+Final Answer: Chính quyền Anh không muốn Gandhi chết trong tù vì cái chết của ông sẽ trở thành một sự kiện chấn động, có thể làm lòng căm phẫn của công chúng Ấn Độ vượt khỏi tầm kiểm soát, dẫn đến các phong trào nổi dậy và bạo loạn quy mô lớn mà Anh không thể đối phó.",32.19,cot
+viquad_train_0111-0002-0005,UIT-ViQuAD2.0,reading_qa,"Vì sao vào thế kỷ 18-19, người ta đua nhau đến dãy Rocky?",thám hiểm địa hình cùng tìm kiếm khoáng sản và lông thú (những nguồn tài nguyên giá trị rất được ưa chuộng vào thế kỷ 18-19),"Vào thế kỷ 18-19, người ta đua nhau đến dãy núi Rocky vì nơi đây có các nguồn tài nguyên giá trị được ưa chuộng, đặc biệt là khoáng sản và lông thú.","Reasoning:
+1. Context cho biết người gốc châu Âu đã dẫn đầu cuộc xâm nhập dãy núi Rocky.
+2. Mục đích của họ là ""thám hiểm địa hình cùng tìm kiếm khoáng sản và lông thú.""
+3. Context nhấn mạnh đây là ""những nguồn tài nguyên giá trị rất được ưa chuộng vào thế kỷ 18-19.""
+4. Vậy động lực chính khiến người ta đua nhau đến dãy Rocky vào thế kỷ 18-19 là sự hấp dẫn của các nguồn tài nguyên quý giá: khoáng sản và lông thú.
+
+Final Answer: Vào thế kỷ 18-19, người ta đua nhau đến dãy núi Rocky vì nơi đây có các nguồn tài nguyên giá trị được ưa chuộng, đặc biệt là khoáng sản và lông thú.",6.66,cot
+viquad_train_0131-0047-0001,UIT-ViQuAD2.0,reading_qa,Ai là người đã viết nên một tác phẩm nói về tiểu sử của Kepler?,Max Caspar,Max Caspar là người đã viết nên tác phẩm nói về tiểu sử của Kepler (xuất bản năm 1948).,"Reasoning:
+
+1. Câu hỏi yêu cầu xác định người đã viết một tác phẩm nói về tiểu sử của Kepler.
+2. Trong đoạn context, có cụm từ rõ ràng: ""tiểu sử Kepler của Max Caspar in năm 1948"".
+3. Điều này xác nhận rằng Max Caspar là tác giả của tác phẩm tiểu sử về Kepler, được xuất bản vào năm 1948.
+
+Final Answer: Max Caspar là người đã viết nên tác phẩm nói về tiểu sử của Kepler (xuất bản năm 1948).",3.17,cot
+viquad_train_0057-0046-0004,UIT-ViQuAD2.0,reading_qa,Mục địch nào mà Bồ Đào Nha sáng lập ra Cộng đồng các quốc gia nói tiếng Bồ Đào Nha?,thúc đẩy liên kết kinh tế và văn hoá mật thiết hơn giữa các quốc gia nói tiếng Bồ Đào Nha trên thế giớ,Mục đích mà Bồ Đào Nha sáng lập ra Cộng đồng các quốc gia nói tiếng Bồ Đào Nha (CPLP) là nhằm thúc đẩy liên kết kinh tế và văn hoá mật thiết hơn giữa các quốc gia nói tiếng Bồ Đào Nha trên thế giới.,"Reasoning:
+Theo context đã cho, vào năm 1996, Bồ Đào Nha đồng sáng lập Cộng đồng các quốc gia nói tiếng Bồ Đào Nha (CPLP). Ngay sau đó, context nêu rõ mục đích bằng cụm từ ""nhằm tìm cách thúc đẩy liên kết kinh tế và văn hoá mật thiết hơn giữa các quốc gia nói tiếng Bồ Đào Nha trên thế giới."" Như vậy, mục đích của CPLP là thúc đẩy mối liên kết kinh tế và văn hoá chặt chẽ hơn giữa các quốc gia sử dụng tiếng Bồ Đào Nha trên toàn thế giới.
+
+Final Answer:
+Mục đích mà Bồ Đào Nha sáng lập ra Cộng đồng các quốc gia nói tiếng Bồ Đào Nha (CPLP) là nhằm thúc đẩy liên kết kinh tế và văn hoá mật thiết hơn giữa các quốc gia nói tiếng Bồ Đào Nha trên thế giới.",4.09,cot
+gsm8k_test_966,vi_gsm8k,math_reasoning,"Greta muốn có bánh brownie cho sinh nhật của mình. Cô ấy đã làm một lô bánh brownie cho chính mình; một tá bánh brownie phủ phô mai gồm một tá mười hai cái. Tại văn phòng của cô ấy, họ đã tổ chức một bữa tiệc và cho cô ấy về nhà với một nửa tá bánh brownie. Khi cô ấy về đến nhà, bạn bè của cô ấy đã tổ chức một bữa tiệc bất ngờ và có tới 4 tá bánh brownie đang chờ đợi. Trong suốt bữa tiệc, đã ăn đi 1 tá rưỡi bánh brownie. Greta còn lại bao nhiêu chiếc bánh brownie từ cả ngày?",48,**48 cái bánh brownie.**,"**Reasoning:**
+
+**Bước 1:** Xác định số bánh brownie Greta tự làm cho mình.
+- Cô ấy đã làm **một lô bánh brownie**, tức là **một tá** = **12 cái**.
+
+**Bước 2:** Xác định số bánh brownie từ văn phòng.
+- Văn phòng cho cô ấy về nhà với **một nửa tá** = **6 cái**.
+
+**Bước 3:** Xác định số bánh brownie từ bữa tiệc bất ngờ của bạn bè.
+- Bạn bè chuẩn bị **4 tá** = 4 × 12 = **48 cái**.
+
+**Bước 4:** Tính tổng số bánh brownie Greta có được trong cả ngày.
+- Tổng = 12 + 6 + 48 = **66 cái**.
+
+**Bước 5:** Xác định số bánh brownie đã ăn trong bữa tiệc.
+- Đã ăn **1 tá rưỡi** = 1,5 × 12 = **18 cái**.
+
+**Bước 6:** Tính số bánh brownie còn lại.
+- Còn lại = 66 − 18 = **48 cái**.
+
+---
+
+Final Answer: **48 cái bánh brownie.**",20.36,cot

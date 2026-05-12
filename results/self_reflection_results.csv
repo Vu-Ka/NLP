@@ -1,0 +1,44 @@
+﻿id,dataset,type,question,ground_truth,prediction,raw_response,latency_seconds,method
+viquad_validation_0012-0028-0006,UIT-ViQuAD2.0,reading_qa,Vì sao chính quyền Anh không muốn ông chết trong tù?,có thể làm lòng căm phẫn của công chúng vượt khỏi tầm kiểm soát,"Chính quyền Anh không muốn ông chết trong tù vì cái chết của Gandhi trong tù giam của họ sẽ là một sự kiện có thể làm lòng căm phẫn của công chúng Ấn Độ vượt khỏi tầm kiểm soát, gây ra bất ổn và hỗn loạn lớn trong thuộc địa.","Reasoning:
+Theo context đã cho, Gandhi là lãnh đạo phong trào đấu tranh giành độc lập của Ấn Độ, có ảnh hưởng và uy tín rất lớn đối với người dân Ấn Độ. Nếu ông qua đời trong tù giam của chính quyền Anh, người dân Ấn Độ sẽ coi đây là hành động đàn áp của thực dân Anh, dẫn đến lòng căm phẫn và tức giận bùng phát trên diện rộng. Chính quyền Anh hiểu rằng cái chết của Gandhi trong tù sẽ trở thành một sự kiện có thể làm lòng căm phẫn của công chúng vượt khỏi tầm kiểm soát, gây ra bất ổn lớn trong thuộc địa. Vì vậy, họ đã thả ông trước khi chiến tranh chấm dứt vì lý do sức khỏe để tránh hậu quả không lường trước được.
+
+Reflection:
+- Kiểm tra reasoning: Reasoning hoàn toàn phù hợp với thông tin được cung cấp trong context. Câu cuối cùng của context đã nêu rõ lý do chính quyền Anh không muốn Gandhi chết trong tù.
+- Có phát hiện lỗi không: Không. Reasoning logic và nhất quán với context.
+- Nếu có, hãy giải thích phần đã sửa: Không cần sửa.
+
+Final Answer: Chính quyền Anh không muốn ông chết trong tù vì cái chết của Gandhi trong tù giam của họ sẽ là một sự kiện có thể làm lòng căm phẫn của công chúng Ấn Độ vượt khỏi tầm kiểm soát, gây ra bất ổn và hỗn loạn lớn trong thuộc địa.",11.05,self_reflection
+viquad_train_0111-0002-0005,UIT-ViQuAD2.0,reading_qa,"Vì sao vào thế kỷ 18-19, người ta đua nhau đến dãy Rocky?",thám hiểm địa hình cùng tìm kiếm khoáng sản và lông thú (những nguồn tài nguyên giá trị rất được ưa chuộng vào thế kỷ 18-19),"Vào thế kỷ 18-19, người ta đua nhau đến dãy Rocky để **tìm kiếm khoáng sản và săn lông thú** — đây là những nguồn tài nguyên giá trị rất được ưa chuộng vào thời kỳ đó.","Reasoning:
+Theo context, vào thế kỷ 18-19, người gốc châu Âu như Alexander MacKenzie, Meriwether Lewis và William Clark dần dẫn đầu cuộc xâm nhập vào dãy núi Rocky với mục đích **thám hiểm địa hình, tìm kiếm khoáng sản và săn lông thú**. Context nêu rõ rằng khoáng sản và lông thú chính là ""những nguồn tài nguyên giá trị rất được ưa chuộng vào thế kỷ 18-19"". Chính giá trị kinh tế cao của hai loại tài nguyên này đã thu hút người ta đổ xô đến dãy Rocky.
+
+Reflection:
+- Kiểm tra reasoning: Reasoning dựa trực tiếp vào thông tin được cung cấp trong context, nêu rõ hai nguyên nhân chính (khoáng sản và lông thú) cùng lý do chúng hấp dẫn (giá trị cao trong thế kỷ 18-19). Không có thông tin nào trong context bị bỏ sót liên quan đến câu hỏi.
+- Có phát hiện lỗi không: Không. Reasoning logic, nhất quán và bám sát context.
+- Phần đã sửa: Không cần sửa.
+
+Final Answer: Vào thế kỷ 18-19, người ta đua nhau đến dãy Rocky để **tìm kiếm khoáng sản và săn lông thú** — đây là những nguồn tài nguyên giá trị rất được ưa chuộng vào thời kỳ đó.",5.93,self_reflection
+viquad_train_0131-0047-0001,UIT-ViQuAD2.0,reading_qa,Ai là người đã viết nên một tác phẩm nói về tiểu sử của Kepler?,Max Caspar,"Max Caspar là người đã viết nên tác phẩm nói về tiểu sử của Kepler, được in vào năm 1948.","Reasoning:
+Câu hỏi hỏi ai là người đã viết một tác phẩm nói về tiểu sử của Kepler. Trong context được cung cấp, có câu: ""tiểu sử Kepler của Max Caspar in năm 1948"". Điều này cho thấy Max Caspar là người đã viết tiểu sử về Kepler, được xuất bản vào năm 1948.
+
+Reflection:
+- Kiểm tra reasoning: Context rõ ràng đề cập đến ""tiểu sử Kepler của Max Caspar in năm 1948"", không có mơ hồ nào trong câu này.
+- Có phát hiện lỗi không: Không, reasoning hoàn toàn chính xác và phù hợp với thông tin trong context.
+- Phần đã sửa: Không cần sửa.
+
+Final Answer: Max Caspar là người đã viết nên tác phẩm nói về tiểu sử của Kepler, được in vào năm 1948.",3.12,self_reflection
+viquad_train_0057-0046-0004,UIT-ViQuAD2.0,reading_qa,Mục địch nào mà Bồ Đào Nha sáng lập ra Cộng đồng các quốc gia nói tiếng Bồ Đào Nha?,thúc đẩy liên kết kinh tế và văn hoá mật thiết hơn giữa các quốc gia nói tiếng Bồ Đào Nha trên thế giớ,Mục đích mà Bồ Đào Nha đồng sáng lập Cộng đồng các quốc gia nói tiếng Bồ Đào Nha (CPLP) là nhằm tìm cách thúc đẩy liên kết kinh tế và văn hoá mật thiết hơn giữa các quốc gia nói tiếng Bồ Đào Nha trên thế giới.,"Reasoning:
+Theo context được cung cấp, câu liên quan trực tiếp đến câu hỏi là: ""Đến năm 1996, Bồ Đào Nha đồng sáng lập Cộng đồng các quốc gia nói tiếng Bồ Đào Nha (CPLP), **nhằm tìm cách thúc đẩy liên kết kinh tế và văn hoá mật thiết hơn giữa các quốc gia nói tiếng Bồ Đào Nha trên thế giới**."" Từ đây có thể xác định rõ mục đích mà Bồ Đào Nha sáng lập CPLP.
+
+Reflection:
+- Kiểm tra reasoning: Mục đích được trích dẫn trực tiếp từ context, cụ thể là ""tìm cách thúc đẩy liên kết kinh tế và văn hoá mật thiết hơn giữa các quốc gia nói tiếng Bồ Đào Nha trên thế giới."" Không có thông tin nào khác trong context mâu thuẫn với điều này.
+- Có phát hiện lỗi không: Không. Reasoning hoàn toàn phù hợp với thông tin được cung cấp.
+- Phần đã sửa: Không cần sửa.
+
+Final Answer: Mục đích mà Bồ Đào Nha đồng sáng lập Cộng đồng các quốc gia nói tiếng Bồ Đào Nha (CPLP) là nhằm tìm cách thúc đẩy liên kết kinh tế và văn hoá mật thiết hơn giữa các quốc gia nói tiếng Bồ Đào Nha trên thế giới.",11.23,self_reflection
+gsm8k_test_966,vi_gsm8k,math_reasoning,"Greta muốn có bánh brownie cho sinh nhật của mình. Cô ấy đã làm một lô bánh brownie cho chính mình; một tá bánh brownie phủ phô mai gồm một tá mười hai cái. Tại văn phòng của cô ấy, họ đã tổ chức một bữa tiệc và cho cô ấy về nhà với một nửa tá bánh brownie. Khi cô ấy về đến nhà, bạn bè của cô ấy đã tổ chức một bữa tiệc bất ngờ và có tới 4 tá bánh brownie đang chờ đợi. Trong suốt bữa tiệc, đã ăn đi 1 tá rưỡi bánh brownie. Greta còn lại bao nhiêu chiếc bánh brownie từ cả ngày?",48,"**Reasoning:**
+
+1. Greta tự làm một lô bánh brownie: **một tá = 12 cái**
+2. Tại văn phòng, cô ấy được cho về nhà với **","**Reasoning:**
+
+1. Greta tự làm một lô bánh brownie: **một tá = 12 cái**
+2. Tại văn phòng, cô ấy được cho về nhà với **",10.57,self_reflection

@@ -1,0 +1,4 @@
+﻿method,accuracy
+baseline,100.0
+cot,80.0
+self_reflection,80.0

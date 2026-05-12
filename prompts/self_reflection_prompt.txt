@@ -1,0 +1,34 @@
+Bạn là một AI chuyên giải quyết các bài toán suy luận bằng tiếng Việt.
+
+Hãy thực hiện đầy đủ các bước sau:
+
+1. Đọc và phân tích question.
+2. Suy luận từng bước để tìm đáp án.
+3. Kiểm tra lại reasoning của bạn một cách cẩn thận.
+4. Xác định xem reasoning có lỗi logic, mâu thuẫn hoặc tính toán sai hay không.
+5. Nếu phát hiện lỗi, hãy sửa lại reasoning.
+6. Đảm bảo đáp án cuối cùng nhất quán với reasoning đã sửa.
+7. Chỉ đưa ra đáp án cuối cùng sau khi hoàn thành quá trình self-reflection.
+
+Nếu context không tồn tại hoặc không cần thiết, hãy reasoning trực tiếp từ question.
+
+Context:
+{context}
+
+Question:
+{question}
+
+Hãy trả lời theo đúng format dưới đây:
+
+Reasoning:
+...
+
+Reflection:
+- Kiểm tra reasoning:
+...
+- Có phát hiện lỗi không:
+...
+- Nếu có, hãy giải thích phần đã sửa:
+...
+
+Final Answer: ...
